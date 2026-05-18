@@ -1,47 +1,43 @@
-HARINI D
-+91 9043048632|dlharini22@gmail.com |LinkedIn |GitHub |LeetCode
+Harini D
++91 9043048632|dlharini22@gmail.com|LinkedIn|GitHub
+LeetCode|Portfolio
 Education
-Sri Manakula Vinayagar Engineering CollegePuducherry
-B.Tech Information Technology (Honors in AI & ML) — CGPA: 9.15/10 2023 – 2027
+Sri Manakula Vinayagar Engineering College2023 – 2027
+B.Tech Information Technology (Honors in AI & ML) — CGPA: 9.15/10 Puducherry
 Technical Skills
 Languages:Java, Python, SQL, Shell Script
 Frameworks & Backend:Spring Boot, REST APIs, Node.js, React Native
-Databases & Data Engineering:MongoDB, Oracle PL/SQL,MySQL, BigQuery, Apache Airflow
+Databases & Data Engineering:MongoDB, Oracle PL/SQL, MySQL, Apache Airflow
 Developer Tools:Git, GitHub, VS Code, Eclipse IDE, MySQL Workbench
-Core CS:OOPs, DBMS, Operating Systems
+Core Concepts:Data Structures, OOPs, DBMS, Operating Systems
 Experience
-Wise Analytics Bengaluru
-Data Science Intern Jan 2025 – Jun 2025
-•Built enterprise-scale monitoring systems for 7,690+ Apache Airflow DAGs across global regions reducing incident
-detection time to under 30 seconds.
-•Developed AI-powered workforce scheduling automation using Google Gemini API reducing manual scheduling effort
-by 95%.
-•Optimized Oracle PL/SQL ETL workflows handling 500K+ daily records using partitioning and bulk processing
-techniques.
-•Engineered automated on-call management platform integrating REST APIs reducing deployment time from 8 hours
-to 5 minutes.
-Infosys Springboard VirtualRemote
-Full Stack Java Developer Intern Dec 2024 – Apr 2025
+Wise Analytics Jan 2025 – Jun 2025
+Data Science Intern Bengaluru
+•Built enterprise-scale monitoring systems for Apache Airflow DAGs reducing incident detection time to under 30 seconds.
+•Developed AI-powered workforce scheduling automation using Gemini API reducing manual scheduling effort.
+•Optimized Oracle PL/SQL ETL workflows handling 500K+ daily records using partitioning and bulk processing techniques.
+•Engineered automated on-call management platform integrating REST APIs reducing deployment time significantly.
+Infosys Springboard VirtualDec 2024 – Apr 2025
+Full Stack Java Developer Intern Remote
 •Developed scalable full stack Java applications using Spring Boot, SQL, and REST APIs.
-•Implemented backend validation workflows and integrated relational database operations for enterprise-style
-applications.
+•Implemented backend validation workflows and integrated relational database operations.
 Projects
 AI-Powered Smart Store Product Locator System|React Native, Node.js, MongoDB, Redis
-•Developed voice-enabled retail assistant enabling users to locate products using speech recognition and real-time
-geolocation navigation.
-•Built scalable backend APIs and inventory tracking system with Redis caching for optimized product search
-performance.
+•Developed a voice-enabled retail assistant enabling users to locate products using speech recognition and geolocation
+navigation.
+•Built scalable backend APIs and inventory tracking system with Redis caching for optimized product search performance.
 •Integrated low-stock alert notifications and dynamic inventory workflows for retail store management.
-AI Workforce Scheduling Automation|Python, Gemini API, REST APIs
-•Built AI-powered workforce scheduling platform automating roster generation using multi-constraint optimization
-logic.
-•Designed intelligent workflow automation reducing manual scheduling operations significantly.
+Smart Home Energy Management System|Java, Spring Boot, MySQL, REST APIs
+•Developed an IoT-based smart energy monitoring system to track and optimize household power consumption in real time.
+•Built backend APIs using Spring Boot and MySQL for device monitoring, energy analytics, and automated usage control.
+•Implemented alert and scheduling features to reduce unnecessary power consumption and improve energy efficiency.
 Achievements
 •Participated in Walmart Global Tech Hackathon contributing to retail environment stabilization initiatives.
-•Competed in 3+ hackathons focused on software engineering and AI-driven solutions.
-•Maintained 9.15 CGPA with Honors specialization in Artificial Intelligence and Machine Learning.
+•Competed in multiple hackathons focused on software engineering and AI-driven solutions.
+•Maintained a CGPA of 9.15 with Honors specialization in Artificial Intelligence and Machine Learning.
 Certifications
-•AWS Cloud Foundations, AWS Generative AI Foundations, AWS Machine Learning Foundations
-•Microsoft Generative AI, Microsoft Prompt Engineering
+•AWS Cloud Foundations and AWS Generative AI Foundations
+•Microsoft Generative AI and Prompt Engineering
 •Cisco Junior Cybersecurity Analyst
-•NPTEL Java Programming, NPTEL Cloud Computing
+•NPTEL Java Programming and Cloud Computing
+•Infosys Springboard Certifications in Java, DSA, and DBMS
