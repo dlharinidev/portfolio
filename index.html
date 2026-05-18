@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harini | Software & AI/ML Developer</title>
+    <meta name="description" content="Portfolio of Harini, a Software & AI/ML Developer passionate about scalable enterprise applications and intelligent systems.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" aria-hidden="true">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" aria-hidden="true"></div>
+<div class="cursor2" aria-hidden="true"></div>
+
+<!-- Interactive Background Canvas -->
+<canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+<header id="header">
+    <div class="container">
+        <nav id="navbar" aria-label="Main Navigation">
+            <a href="#header" class="logo" aria-label="Home"><span>H</span>arini D</a>
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Specializations</a></li>
+                <li><a href="#portfolio">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-text hidden">
+            <h1>Software / AIML Developer</h1>
+            <a href="#about" class="btn btn-primary mt-4" aria-label="Discover more about Harini">Discover More</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="about-heading">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1 hidden">
+                    <div class="img-wrapper tilt-element">
+                        <img src="images/user.jpg" alt="Portrait of Harini">
+                    </div>
+                </div>
+                <div class="about-col-2 hidden delay-1">
+                    <h2 id="about-heading" class="sub-title">About Me</h2>
+                    <p class="about-desc">
+                        B.Tech Information Technology student with Honors in AI & ML. 
+                        I have a proven track record of maintaining a 9.15 CGPA and actively participating in global hackathons like Walmart Global Tech. 
+                        Passionate about building scalable applications and implementing AI-driven solutions to optimize business workflows.
+                    </p>
+
+                    <div class="tab-titles" role="tablist">
+                        <button class="tab-links active-link" onclick="opentab('skills')" role="tab" aria-selected="true" aria-controls="skills">Skills</button>
+                        <button class="tab-links" onclick="opentab('experience')" role="tab" aria-selected="false" aria-controls="experience">Experience</button>
+                        <button class="tab-links" onclick="opentab('education')" role="tab" aria-selected="false" aria-controls="education">Education</button>
+                        <button class="tab-links" onclick="opentab('certifications')" role="tab" aria-selected="false" aria-controls="certifications">Certifications</button>
+                    </div>
+
+                    <div class="tab-contents active-tab glass-panel" id="skills" role="tabpanel">
+                        <ul>
+                            <li><i class="fa-solid fa-code" aria-hidden="true"></i> <span>Languages & Frameworks</span><br>Java, Python, Spring Boot, React Native, Node.js</li>
+                            <li><i class="fa-solid fa-database" aria-hidden="true"></i> <span>Data Engineering</span><br>SQL, MongoDB, Oracle PL/SQL, Apache Airflow, BigQuery</li>
+                            <li><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> <span>Developer Tools</span><br>Git, VS Code, Eclipse IDE, MySQL Workbench</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents glass-panel" id="experience" role="tabpanel" hidden>
+                        <ul>
+                            <li><i class="fa-solid fa-chart-line" aria-hidden="true"></i> <span>Wise Analytics</span><br>Data Science Intern (Jan 2025 - Jun 2025)</li>
+                            <li><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> <span>Infosys Springboard</span><br>Full Stack Java Developer Intern (Dec 2024 - Apr 2025)</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents glass-panel" id="education" role="tabpanel" hidden>
+                        <ul>
+                            <li><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> <span>B.Tech IT (Honors in AI & ML)</span><br>Sri Manakula Vinayagar Engineering College (2023-2027) - CGPA 9.15</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tab-contents glass-panel" id="certifications" role="tabpanel" hidden>
+                        <ul>
+                            <li><i class="fa-brands fa-aws" aria-hidden="true"></i> <span>AWS Certifications</span><br>Cloud Foundations, Generative AI, Machine Learning Foundations</li>
+                            <li><i class="fa-brands fa-microsoft" aria-hidden="true"></i> <span>Microsoft Certifications</span><br>Generative AI, Prompt Engineering</li>
+                            <li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <span>Additional Certifications</span><br>Cisco Junior Cybersecurity Analyst, NPTEL Java & Cloud Computing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" aria-labelledby="services-heading">
+        <div class="container">
+            <h2 id="services-heading" class="sub-title hidden">Specializations</h2>
+            <div class="services-list">
+                <div class="hidden">
+                    <article class="tilt-element">
+                        <i class="fa-brands fa-java" aria-hidden="true"></i>
+                        <h3>Full Stack Engineering</h3>
+                        <p>Developing scalable backend APIs and robust enterprise applications using Spring Boot, Node.js, and React Native.</p>
+                    </article>
+                </div>
+
+                <div class="hidden delay-1">
+                    <article class="tilt-element">
+                        <i class="fa-solid fa-robot" aria-hidden="true"></i>
+                        <h3>AI & Machine Learning</h3>
+                        <p>Building intelligent systems, workflow automation, and scheduling algorithms utilizing Python and the Gemini API.</p>
+                    </article>
+                </div>
+
+                <div class="hidden delay-2">
+                    <article class="tilt-element">
+                        <i class="fa-solid fa-server" aria-hidden="true"></i>
+                        <h3>Data Engineering & Cloud</h3>
+                        <p>Designing enterprise monitoring systems and optimizing ETL pipelines using Apache Airflow, Oracle PL/SQL, and AWS.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" aria-labelledby="portfolio-heading">
+        <div class="container">
+            <h2 id="portfolio-heading" class="sub-title hidden">My Projects</h2>
+
+            <div class="work-list">
+                <div class="hidden">
+                    <article class="work tilt-element">
+                        <img src="images/work1.png" alt="Smart Store Product Locator App Screenshot">
+                        <div class="layer">
+                            <h3>Smart Store Product Locator</h3>
+                            <p>AI retail assistant built with React Native and MongoDB featuring voice recognition and real-time geolocation.</p>
+                            <a href="#" aria-label="View Smart Store Project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="hidden delay-1">
+                    <article class="work tilt-element">
+                        <img src="images/work2.png" alt="Smart Home Energy Management System Screenshot">
+                        <div class="layer">
+                            <h3>Smart Home Energy System</h3>
+                            <p>Enterprise Full Stack Java application using Spring Boot and SQL to monitor and optimize smart home energy consumption.</p>
+                            <a href="#" aria-label="View SHEMS Project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" aria-labelledby="certifications-heading">
+        <div class="container">
+            <h2 id="certifications-heading" class="sub-title hidden">Certifications</h2>
+            <div class="certifications-list">
+                <div class="hidden">
+                    <article class="cert-card tilt-element">
+                        <i class="fa-brands fa-aws" aria-hidden="true"></i>
+                        <h3>AWS Suite</h3>
+                        <p>Certified in Cloud Foundations, Generative AI Foundations, and Machine Learning Foundations. Strong foundations in AWS cloud infrastructure and AI integration.</p>
+                    </article>
+                </div>
+
+                <div class="hidden delay-1">
+                    <article class="cert-card tilt-element">
+                        <i class="fa-brands fa-microsoft" aria-hidden="true"></i>
+                        <h3>Microsoft AI</h3>
+                        <p>Certified in Generative AI and Prompt Engineering. Experienced in designing advanced workflows and leveraging enterprise AI capabilities.</p>
+                    </article>
+                </div>
+
+                <div class="hidden delay-2">
+                    <article class="cert-card tilt-element">
+                        <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                        <h3>Cisco Security</h3>
+                        <p>Certified Junior Cybersecurity Analyst. Proficient in identifying system vulnerabilities, network security, and defensive security measures.</p>
+                    </article>
+                </div>
+
+                <div class="hidden delay-3">
+                    <article class="cert-card tilt-element">
+                        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                        <h3>NPTEL Academics</h3>
+                        <p>Elite certifications in Advanced Java Programming and Cloud Computing. Heavy academic specialization in distributed architecture.</p>
+                    </article>
+                </div>
+
+                <div class="hidden delay-1">
+                    <article class="cert-card tilt-element">
+                        <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+                        <h3>Infosys Springboard</h3>
+                        <p>Certified in Full Stack Java Development, Data Structures & Algorithms (DSA), and Database Management Systems (DBMS). In-depth training in core CS fundamentals and enterprise architecture.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-heading">
+        <div class="container hidden">
+            <div class="contact-wrapper">
+                <div class="contact-left">
+                    <h2 id="contact-heading" class="sub-title">Contact Me</h2>
+                    <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> dlharini22@gmail.com</p>
+                    <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 9043048632</p>
+                    
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/dlharinidev/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/dlharinidev/" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                    
+                    <a href="harini-resume.pdf" download class="btn btn-secondary mt-4">Download Resume <i class="fa-solid fa-download" aria-hidden="true"></i></a>
+                </div>
+                
+                <div class="contact-right">
+                    <form id="dataForm" class="glass-form tilt-element" aria-label="Contact Form">
+                        <div class="input-group">
+                            <label for="name" class="visually-hidden">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="role" class="visually-hidden">Your Role</label>
+                            <input type="text" id="role" name="role" placeholder="Your Role" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save to Excel <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container text-center">
+        <p>&copy; 2026 Harini. Crafted with passion & intelligence.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
